@@ -1,0 +1,7 @@
+{
+    "filesProcessed": 200,
+    "baselineSeconds": 0.54,
+    "optimizedSeconds": 0.5,
+    "speedupX": 1.08,
+    "methodUsed": "multiprocessing"
+}
